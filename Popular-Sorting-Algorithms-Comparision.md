@@ -1,12 +1,14 @@
 * **Algorithm Runtime Comparisions**    
 
-          Algorithm         Random-Case        Worst-Case     
-        1. Insertion Sort        O(N*N)             O(N*N)    
-        2. Selection Sort        O(N*N)             O(N*N)    
-        3. Quick Sort            O(NlogN)           O(N*N)    
-        4. Heap Sort             O(NlogN)           O(NlogN)
-        5. Merge Sort            O(NlogN)           O(NlogN)
-        6. Bubble Sort           O(N*N)             O(N*N)    
+            Algorithm-Type      Algorithm         Random-Case        Worst-Case     
+        1.       Sorting      Insertion Sort        O(N*N)             O(N*N)    
+        2.       Sorting      Selection Sort        O(N*N)             O(N*N)    
+        3.       Sorting      Quick Sort            O(NlogN)           O(N*N)    
+        4.       Sorting      Heap Sort             O(NlogN)           O(NlogN)
+        5.       Sorting      Merge Sort            O(NlogN)           O(NlogN)
+        6.       Sorting      Bubble Sort           O(N*N)             O(N*N)    
+        7.       Searching    Linear Search         O(N)               O(N)
+        8.       Searching    Binary Search         O(logN)            O(logN)
 
 * **Which sorting algorithm should we use**
 
